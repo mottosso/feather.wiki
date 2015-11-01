@@ -1,4 +1,4 @@
-On Ubuntu 14.10
+On Ubuntu 14.04
 
 **Requirements**
 
