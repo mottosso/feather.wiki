@@ -1,3 +1,1 @@
-FEATHER WIKI
-============
-[todo]
+Welcome to the Feather Wiki page!
