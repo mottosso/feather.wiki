@@ -5,7 +5,7 @@ On Ubuntu 14.04
 - Qt 5.5+
  
  ```bash
-$ sudo apt-add-repository ppa:beineri/opt-qt55-trusty
+$ sudo apt-add-repository ppa:beineri/opt-e.qt55-trusty
 $ sudo apt-get update
 $ sudo apt-get install qt-latest
 $ sudo apt-get install qtcreator-latest  # Optional
@@ -53,8 +53,8 @@ Now onto the actual building.
 
 ```bash
 $ git clone https://github.com/richardlayman/feather.git
-$ cd feather
-$ cmake .
+$ cd feather/build
+$ cmake ../
 $ make
 $ make install
 ```
