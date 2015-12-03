@@ -21,18 +21,25 @@ sudo apt-get install cmake
 - Boost 1.52+
 
   ```bash
-$ sudo apt-get install libboost-all-dev
+sudo apt-get install libboost-all-dev
 ```
 
 ### Building
 
+```bash
+git clone https://github.com/feather3d/feather.git
+git clone https://github.com/feather3d/feather-plugins.git
+git clone https://github.com/feather3d/feather-ui.git
+```
+
 At the time of this writing, there are a few things to do before a successful build.
 
-  ```bash
-$ # Append missing directory.
-$ cp -r src/lib/qml/shaders/vert src/lib/qml/shaders/geom
-$ # Disable one of the CMakeLists.txt files
-$ nano assets/images/CMakeLists.txt
+```bash
+cd feather
+# Append missing directory.
+cp -r src/lib/qml/shaders/vert/* src/lib/qml/shaders/geom
+# Disable one of the CMakeLists.txt files
+nano assets/images/CMakeLists.txt
 ```
 
 ```bash
@@ -47,21 +54,23 @@ INSTALL(FILES ${IMAGE_FILES} DESTINATION /usr/local/feather/ui/images)
 # ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ```
 
-**1. Build**
-
-Now onto the actual building.
+Now we can build the core.
 
 ```bash
-$ git clone https://github.com/richardlayman/feather.git
-$ cd feather/build
-$ cmake ../
-$ make
-$ make install
+cd build
+cmake ..
+make
+sudo make install
 ```
 
-- [Full output][1]
+And plug-ins.
 
-[1]: https://gist.github.com/mottosso/feff04e7b68113ad69c8
+```bash
+cd ../../feather-plugins/build
+cmake ..
+make
+sudo make install
+```
 
 **2. Append dynamic libraries to `LD_LIBRARY_PATH`**
 
