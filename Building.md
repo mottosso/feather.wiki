@@ -37,7 +37,7 @@ At the time of this writing, there are a few things to do before a successful bu
 ```bash
 cd feather
 # Append missing directory.
-cp -r src/lib/qml/shaders/vert/* src/lib/qml/shaders/geom
+cp -r src/lib/qml/shaders/vert src/lib/qml/shaders/geom
 # Disable one of the CMakeLists.txt files
 nano assets/images/CMakeLists.txt
 ```
