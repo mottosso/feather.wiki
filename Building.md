@@ -5,17 +5,17 @@ On Ubuntu 14.04
 - Qt 5.5+
  
  ```bash
-$ sudo apt-add-repository ppa:beineri/opt-e.qt55-trusty
-$ sudo apt-get update
-$ sudo apt-get install qt-latest
-$ sudo apt-get install qtcreator-latest  # Optional
+sudo apt-add-repository ppa:beineri/opt-e.qt55-trusty
+sudo apt-get update
+sudo apt-get install qt-latest
+sudo apt-get install qtcreator-latest  # Optional
 ```
 - CMake 3.2+
   
  ```bash
-$ sudo add-apt-repository ppa:george-edison55/cmake-3.x
-$ sudo apt-get update
-$ sudo apt-get install cmake
+sudo add-apt-repository ppa:george-edison55/cmake-3.x
+sudo apt-get update
+sudo apt-get install cmake
 ```
 
 - Boost 1.52+
